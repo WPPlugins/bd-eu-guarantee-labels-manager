@@ -1,0 +1,68 @@
+/* Frontend guarantee-label styles. Loaded through wp_enqueue_style(). */
+.garan-nested-trigger {
+    display: inline-block !important;
+    cursor: pointer !important;
+    margin: 10px 0 !important;
+    vertical-align: middle !important;
+}
+.garan-modal-overlay {
+    position: fixed !important;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, .8);
+    display: none;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 99999999;
+}
+.garan-modal-overlay.is-open {
+    display: flex;
+}
+.garan-modal-content {
+    background: #fff !important;
+    padding: 24px !important;
+    border-radius: 8px !important;
+    max-width: 480px !important;
+    width: 90% !important;
+    text-align: center !important;
+    position: relative !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .5) !important;
+}
+.garan-modal-close {
+    position: absolute !important;
+    top: 5px !important;
+    right: 12px !important;
+    font-size: 28px !important;
+    cursor: pointer !important;
+    border: 0 !important;
+    background: none !important;
+    font-weight: bold !important;
+    color: #333 !important;
+    line-height: 1 !important;
+    z-index: 10 !important;
+}
+.garan-svg-container img,
+.garan-svg-container svg {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 75vh !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+.garan-print-btn {
+    display: inline-block !important;
+    margin-top: 15px !important;
+    padding: 10px 20px !important;
+    background: #003399 !important;
+    color: #fff !important;
+    text-decoration: none !important;
+    border-radius: 4px !important;
+    font-weight: bold !important;
+    font-family: system-ui, -apple-system, sans-serif !important;
+    font-size: 14px !important;
+}
+.garan-print-btn:hover {
+    background: #002266 !important;
+    color: #fff !important;
+}
